@@ -418,7 +418,7 @@ This project was built with the help of AI assistants. **Claude (Anthropic) and 
 ## 📄 Documentation
 
 Full documentation (architecture, features, setup, limitations, demo guide, glossary):
-**[AI_Tennis_Match_Analyzer_Documentation.pdf](AI_Tennis_Match_Analyzer_Documentation.pdf)**
+**[AI_Tennis_Match_Analyzer_Documentation.pdf](Documentation.pdf)**
 
 ---
 
