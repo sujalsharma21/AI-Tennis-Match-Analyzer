@@ -100,7 +100,7 @@ The whole application lives in a **single file: [`app.py`](app.py)** and is tune
   </tr>
   <tr>
     <td align="center"><b>📊 Dashboard Overview</b><br><img src="assets/Dashboard_Overview.png" width="100%"></td>
-    <td align="center"><b>🔥 Player Heatmaps</b><br><img src="assets/heatmap.png" width="100%"></td>
+    <td align="center"><b>🔥 Player Heatmaps</b><br><img src="assets/Player_Heatmaps.png" width="100%"></td>
   </tr>
   <tr>
     <td align="center"><b>🎾 Ball Trajectory</b><br><img src="assets/Ball_Trajectory.png" width="100%"></td>
