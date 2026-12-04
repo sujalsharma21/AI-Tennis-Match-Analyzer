@@ -425,7 +425,7 @@ Full documentation (architecture, features, setup, limitations, demo guide, glos
 ## 👤 Author
 
 **sujal sharma**
-🔗 [LinkedIn](https://www.linkedin.com/in/sujal-sharma-21suji08/) · [GitHub](https://github.com/YOUR_USERNAME) · ✉️ sujalsharma2108@gmail.com
+🔗 [LinkedIn](https://www.linkedin.com/in/sujal-sharma-21suji08/) · [GitHub](https://github.com/sujalsharma21) · ✉️ sujalsharma2108@gmail.com
 
 ---
 
