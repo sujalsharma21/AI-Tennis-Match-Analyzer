@@ -21,7 +21,6 @@
 
 <br>
 
-<img src="assets/banner.png" alt="AI Tennis Match Analyzer banner" width="90%">
 
 </div>
 
