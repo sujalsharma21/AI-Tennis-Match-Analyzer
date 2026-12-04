@@ -14,7 +14,7 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Charts-3F4F75?logo=plotly&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-[📄 Project Documentation (PDF)](AI_Tennis_Match_Analyzer_Documentation.pdf) ·
+[📄 Project Documentation (PDF)](AI Tennis Match Analyzer Documentation.pdf) ·
 [🎥 Demo Video](#-demo-video) ·
 [🚀 Quick Start](#-quick-start) ·
 [🧠 How It Works](#-how-it-works--data-flow)
