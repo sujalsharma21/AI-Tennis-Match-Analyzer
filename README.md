@@ -86,7 +86,7 @@ The whole application lives in a **single file: [`app.py`](app.py)** and is tune
 
 | Input 1 | Input 2 |
 |:---:|:---:|
-| [![Input 1](assets/input1_thumbnail.png)](input_data/17244734_1080_1920_30fps.mp4) | [![Input 2](assets/input2_thumbnail.png)](input/input_video_2.mp4) |
+| [![Input 1](assets/input1_thumbnail.png)](input_data/17244734_1080_1920_30fps.mp4) | [![Input 2](assets/input2_thumbnail.png)](input_data/17244768_1920_1080_30fps.mp4) |
 | `input/input_video_1.mp4` | `input/input_video_2.mp4` |
 
 ---
