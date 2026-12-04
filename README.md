@@ -95,7 +95,7 @@ The whole application lives in a **single file: [`app.py`](app.py)** and is tune
 
 <table>
   <tr>
-    <td align="center"><b>🏠 Home / Upload</b><br><img src="assets/home.png" width="100%"></td>
+    <td align="center"><b>🏠 Home / Upload</b><br><img src="assets/Home _Upload.png" width="100%"></td>
     <td align="center"><b>🎬 Live Analysis</b><br><img src="assets/analysis.png" width="100%"></td>
   </tr>
   <tr>
