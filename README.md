@@ -424,9 +424,8 @@ Full documentation (architecture, features, setup, limitations, demo guide, glos
 
 ## 👤 Author
 
-**YOUR NAME**
-🎓 YOUR COLLEGE / COMPANY
-🔗 [LinkedIn](https://www.linkedin.com/in/YOUR_PROFILE) · [GitHub](https://github.com/YOUR_USERNAME) · ✉️ your.email@example.com
+**sujal sharma**
+🔗 [LinkedIn](https://www.linkedin.com/in/sujal-sharma-21suji08/) · [GitHub](https://github.com/YOUR_USERNAME) · ✉️ sujalsharma2108@gmail.com
 
 ---
 
