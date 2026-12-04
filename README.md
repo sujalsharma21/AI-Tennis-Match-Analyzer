@@ -14,7 +14,7 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Charts-3F4F75?logo=plotly&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-[📄 Project Documentation (PDF)](#-Documentation.pdf) ·
+[📄 Project Documentation (PDF)](Documentation.pdf) ·
 [🎥 Demo Video](#-demo-video) ·
 [🚀 Quick Start](#-quick-start) ·
 [🧠 How It Works](#-how-it-works--data-flow)
